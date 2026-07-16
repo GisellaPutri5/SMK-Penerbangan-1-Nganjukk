@@ -1,0 +1,253 @@
+body{
+    background:#f5efe6;
+    font-family:'Segoe UI', sans-serif;
+    color:#2b1b12;
+}
+
+.navbar{
+    background-color:#6f4e37 !important;
+}
+
+.navbar-brand,
+.nav-link{
+    color:white !important;
+}
+
+.nav-link:hover{
+    color:#e8c39e !important;
+}
+
+h1, h2, h3, h4, h5{
+    color:#3e2723;
+}
+
+
+.btn-primary{
+    background-color:#6f4e37;
+    border-color:#6f4e37;
+}
+
+.btn-primary:hover{
+    background-color:#4e342e;
+    border-color:#4e342e;
+}
+
+.btn-warning{
+    background-color:#c69c6d;
+    border-color:#c69c6d;
+    color:#2b1b12;
+}
+
+
+.profil-banner{
+    position:relative;
+    text-align:center;
+}
+
+.profil-banner img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(255,255,255,0.45);
+}
+
+.overlay h1{
+    color:#2b1b12;
+    font-size:50px;
+    font-weight:bold;
+}
+
+
+.card{
+    transition:0.3s;
+    border:none;
+    background:#fffaf5;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+
+.accordion-button{
+    background:#d7b899;
+    color:#2b1b12;
+    font-weight:bold;
+}
+
+.accordion-button:not(.collapsed){
+    background:#8d6e63;
+    color:white;
+}
+
+
+footer{
+    margin-top:40px;
+    background:#3e2723 !important;
+}
+
+
+img{
+    border-radius:15px;
+}
+
+.hero{
+    background:#6f4e37;
+    color:white;
+}
+
+
+.badge-coklat{
+    background:#6f4e37;
+    color:white;
+}
+
+.badge-coklat-muda{
+    background:#a1887f;
+    color:white;
+}
+
+.badge-emas{
+    background:#c69c6d;
+    color:#2b1b12;
+}
+
+
+footer{
+    background:#3e2723 !important;
+}
+
+.kontak-bg{
+    min-height:100vh;
+    background-image:url("smk/smk1.jpeg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.kontak-overlay{
+    min-height:100vh;
+    background:rgba(245,239,230,0.85);
+}
+
+
+.kontak-bg h1{
+    color:#3e2723;
+}
+
+
+.kontak-bg .card{
+    background:rgba(255,255,255,0.85);
+    backdrop-filter:blur(5px);
+}
+
+.table{
+    background: white;
+}
+
+.list-group-item{
+    background:#fffaf5;
+}
+
+.card{
+    border-radius:15px;
+}
+
+/* ===================== PPDB ===================== */
+
+.ppdb-bg{
+    min-height:100vh;
+    background-image:url("smk/pesawat.jpg"); /* ganti dengan nama foto kamu */
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    position:relative;
+}
+
+.ppdb-overlay{
+    min-height:100vh;
+    background:rgba(245,239,230,0.85);
+    display:flex;
+    align-items:center;
+}
+
+.ppdb-hero h1{
+    font-size:55px;
+    font-weight:bold;
+    color:#3e2723;
+}
+
+.ppdb-hero p{
+    font-size:20px;
+    color:#4e342e;
+}
+
+.btn-ppdb{
+    background:#c69c6d;
+    color:#2b1b12;
+    border:none;
+    padding:12px 30px;
+    font-weight:bold;
+    border-radius:30px;
+}
+
+.btn-ppdb:hover{
+    background:#6f4e37;
+    color:white;
+}
+
+.btn-brosur{
+    background:#198754;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:30px;
+    margin-left:10px;
+}
+
+.btn-brosur:hover{
+    background:#146c43;
+}
+
+/* ===========================
+   PPDB
+=========================== */
+
+.ppdb-card{
+    background:#6f4e37;
+    color:white;
+    border:none;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.ppdb-card:hover{
+    transform:translateY(-10px);
+    background:#5d4037;
+}
+
+.ppdb-card h4{
+    color:#fff;
+}
+
+.ppdb-card p{
+    color:#f5f5f5;
+}
+
+.ppdb-card .badge{
+    font-size:14px;
+    padding:8px 14px;
+}
